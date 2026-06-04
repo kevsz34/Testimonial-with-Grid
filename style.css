@@ -25,10 +25,12 @@
 }
 
 body{
+   
     font-family: 'Barlow Semi Condensed';
-    background-color: var(--grey-100);
+    background-color: var(--grey-200);
 }
 main{
+     min-height: 100vh;
     padding:  80px 0px;
     display: flex;
     flex-direction: column;
