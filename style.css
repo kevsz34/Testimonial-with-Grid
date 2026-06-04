@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*::before,
+*::after,
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    /*Primary*/ 
+
+--purple-50: hsl(260, 100%, 95%);
+--purple-300: hsl(264, 82%, 80%);
+--purple-500: hsl(263, 55%, 52%);
+
+    /*Neutral*/
+
+--white: hsl(0, 0%, 100%);
+--grey-100: hsl(214, 17%, 92%);
+--grey-200: hsl(0, 0%, 81%);
+--grey-400: hsl(224, 10%, 45%);
+--grey-500: hsl(217, 19%, 35%);
+--dark-blue: hsl(217, 30%, 14%);
+--black: hsl(0, 0%, 7%);
+}
+
+body{
+    font-family: 'Barlow Semi Condensed';
+    background-color: var(--grey-100);
+}
+main{
+    padding:  80px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    place-items: center;
+}
+img{
+    max-height: 30px;
+    max-width: 30px;
+    border-radius: 50%;
+}
+span{
+     font-size: 11px;
+}
+h2{
+    font-weight: 500;
+    width: 100%;
+    font-size: 1.3rem;
+}
+p{
+    max-width: 100%;
+    line-height: 1.2rem;
+    font-size: 13px;
+}
+.nameSect{
+    display: flex;
+    flex-direction: column;
+}
+.creatorSect{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+.creatorSect p{
+    font-size: 12px;
+    font-weight: 500;
+}
+.textSect{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+article{
+    box-shadow: 10px 10px 50px 0px hsla(217, 30%, 14%, 0.429);
+    width: 305px;
+}
+#quoteSign{
+    display: none;
+}
+#frstArtc{
+    border-radius: 10px;
+    padding: 30px;
+    color: var(--white);
+    background-color: var(--purple-500);
+}
+#frstArtc img{
+    border: 2px solid var(--purple-300);
+}
+#frstArtc .nameSect p{
+    
+    color: var(--purple-50);
+}
+#frstArtc span{
+    color: var(--purple-50);
+}
+
+#frstArtc .textSect p{
+    color: var(--purple-50);
+}
+
+
+
+#scndArtc{
+    border-radius: 10px;
+    padding: 30px;
+    background-color: var(--grey-500);
+}
+#scndArtc .nameSect{
+   color: var(--grey-100);
+}
+#scndArtc span{
+   color: var(--grey-200);
+}
+#scndArtc h2{
+   color: var(--white);
+}
+#scndArtc .textSect p{
+   color: var(--grey-200);
+}
+
+
+
+#thrdArtc{
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 30px;
+}
+#thrdArtc .nameSect{
+   color: var(--grey-500);
+}
+#thrdArtc span{
+   color: var(--grey-500);
+}
+#thrdArtc h2{
+   color: var(--grey-500);
+}
+#thrdArtc .textSect p{
+   color: var(--grey-500);
+}
+
+
+#frthArtc{
+    color: var(--white);
+    background-color: var(--dark-blue);
+    border-radius: 10px;
+    padding: 30px;
+}
+#frthArtc img{
+    border: 2px solid var(--purple-500);
+}
+#frthArtc .nameSect{
+   color: var(--grey-100);
+}
+#frthArtc span{
+   color: var(--grey-200);
+}
+#frthArtc h2{
+   color: var(--grey-200);
+}
+#frthArtc .textSect p{
+   color: var(--grey-200);
+}
+
+
+#ffthArtc{
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 30px;
+}
+#ffthArtc .nameSect{
+   color: var(--grey-500);
+}
+#ffthArtc span{
+   color: var(--grey-400);
+}
+#ffthArtc h2{
+   color: var(--grey-500);
+}
+#ffthArtc .textSect p{
+   color: var(--grey-400);
+}
+
+
+@media(min-width:1024px){
+    main{
+        display: grid;
+        place-content: center;
+        grid-template-columns: 240px 300px 250px 250px;
+        grid-template-rows: 300px 280px;
+    }
+    #quoteSign{
+        display: block;
+        position: absolute;
+        width: 250px;
+        height: 250px;
+        background: url(images/bg-pattern-quotation.svg);
+        background-repeat: no-repeat;
+        z-index: -1;
+        left: 380px;
+        top: 0;
+    }
+  
+    #frstArtc{
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        height: 100%;
+        grid-area: 1/1/1/3;
+    }
+    #frstArtc #textSect{
+        position: relative;
+        z-index: 3;
+    }
+    #frstArtc .textSect p{
+        max-width: 460px;
+    color: var(--purple-50);
+}
+
+    #scndArtc{
+        width: 100%;
+        height: 100%;
+        grid-area: 1;
+    }
+    #thrdArtc{
+        width: 100%;
+        height: 100%;
+        grid-area: 2;
+    }
+    #frthArtc{
+        width: 100%;
+        height: 100%;
+         grid-area: 2/2/2/4;
+    }
+    #ffthArtc{
+        width: 100%;
+        height: 100%;
+        grid-area: 1/4/3/4;
+    }
+}
